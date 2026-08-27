@@ -402,6 +402,13 @@ const zodUtilities: ZodResource[] = [
     description: "Compact binary serialization that uses your Zod schema as the wire format. No IDL or codegen.",
     slug: "ChiChuRita/shorn",
   },
+  {
+    name: "zod-funnel",
+    url: "https://github.com/Roman86/zod-funnel",
+    description:
+      "Accept many input shapes, parse to one canonical Zod schema — declare the target once and funnel alternates into it with type-checked mappers.",
+    slug: "Roman86/zod-funnel",
+  },
 ];
 
 export {
